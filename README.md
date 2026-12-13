@@ -115,6 +115,8 @@ https://app.powerbi.com/view?r=eyJrIjoiMDczMmNmYWMtN2Y1Mi00NGM1LTg1M2QtNDYxMGFmY
 `SQL Server` `Power Query` `Power BI` `DAX` `Business Intelligence` `Data Analytics` `Data Visualization` `Project Management Analytics`
 
 ---
+<img width="1210" height="876" alt="cover" src="https://github.com/user-attachments/assets/dbd1c87b-e98f-42aa-ae3f-813b2797ed81" />
+
 [PMO dashboard (3).pdf](https://github.com/user-attachments/files/36284164/PMO.dashboard.3.pdf)
 
 
