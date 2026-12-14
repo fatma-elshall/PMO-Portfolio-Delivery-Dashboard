@@ -8,7 +8,7 @@ The PMO Portfolio & Delivery Dashboard is an end-to-end Business Intelligence so
 
 The solution transforms structured project management data into actionable insights through SQL Server, Power Query, Power BI, and DAX.
 
-**Important:** Northstar Digital Solutions is a fictional organization. All company names, client records, employee names, project details, financial figures, and operational metrics in this project are entirely synthetic and created for demonstration purposes.
+**Important:** All the data is a fictional organization. All company names, client records, employee names, project details, financial figures, and operational metrics in this project are entirely synthetic and created for demonstration purposes.
 
 ## Business Problem
 
@@ -115,9 +115,9 @@ https://app.powerbi.com/view?r=eyJrIjoiMDczMmNmYWMtN2Y1Mi00NGM1LTg1M2QtNDYxMGFmY
 `SQL Server` `Power Query` `Power BI` `DAX` `Business Intelligence` `Data Analytics` `Data Visualization` `Project Management Analytics`
 
 ---
-<img width="1210" height="876" alt="cover" src="https://github.com/user-attachments/assets/dbd1c87b-e98f-42aa-ae3f-813b2797ed81" />
+<img width="1227" height="877" alt="cover" src="https://github.com/user-attachments/assets/18a852de-0945-45fd-952f-ddafb7e1cabd" />
 
-[PMO dashboard (3).pdf](https://github.com/user-attachments/files/36284164/PMO.dashboard.3.pdf)
+[PMO_Dashboard_Documentation.docx.pdf](https://github.com/user-attachments/files/36327610/PMO_Dashboard_Documentation.docx.pdf)
 
+[PMO dashboard (3).pdf](https://github.com/user-attachments/files/36327625/PMO.dashboard.3.pdf)
 
-[PMO_Portfolio_Delivery_Dashboard_Documentation.docx.pdf](https://github.com/user-attachments/files/36284153/PMO_Portfolio_Delivery_Dashboard_Documentation.docx.pdf)
